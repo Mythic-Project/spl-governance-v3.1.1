@@ -397,6 +397,26 @@ dependencies = [
 ]
 
 [[package]]
+name = "bincode"
+version = "2.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "36eaf5d7b090263e8150820482d5d93cd964a81e4019913c972f4edcc6edb740"
+dependencies = [
+ "bincode_derive",
+ "serde",
+ "unty",
+]
+
+[[package]]
+name = "bincode_derive"
+version = "2.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "bf95709a440f45e986983918d0e8a1f30a9b1df04918fc828670606804ac3c09"
+dependencies = [
+ "virtue",
+]
+
+[[package]]
 name = "bindgen"
 version = "0.60.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4634,7 +4654,7 @@ checksum = "87b4533fe4abfd4c540ece335ad767cc91e93a5263069e2e59225be555c5c839"
 dependencies = [
  "Inflector",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bs58",
  "bv",
  "lazy_static",
@@ -4657,7 +4677,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ceb299cd9df79f4c1abda6f140813f1e451a9a8810d18b84ff9dc3b81f1593c6"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "bytemuck",
  "log",
  "num-derive",
@@ -4706,7 +4726,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "cf5e23754aca30cfde17c0b1822fd0c728413d9000f86fb69b2e7f6db41146d9"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "crossbeam-channel",
  "futures 0.3.21",
  "solana-banks-interface",
@@ -4745,7 +4765,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "508172ef9abbb5ce5cbfb4d2d9e3b134daa470a4342f2f8ddb009b02352c3bc9"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "byteorder",
  "libsecp256k1",
  "log",
@@ -4861,7 +4881,7 @@ dependencies = [
  "async-mutex",
  "async-trait",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bs58",
  "bytes",
  "clap 2.34.0",
@@ -4922,7 +4942,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b80b3dd0cd746511a4bbf9a64a8ddb2b528800437928dd90a1a16ef0e1b95be3"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "chrono",
  "serde",
  "serde_derive",
@@ -4938,7 +4958,7 @@ checksum = "d6085a6b90186198b220b47dabf4cd77d46d6b71639421ab7f01e8893ae2fdc0"
 dependencies = [
  "ahash",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bs58",
  "chrono",
  "crossbeam-channel",
@@ -4997,7 +5017,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5f820fa8da822aee68e97d2b8f33265f9ffa383178b7c55e7f36516a52d8450b"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "crossbeam-channel",
  "dlopen",
  "dlopen_derive",
@@ -5020,7 +5040,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "9e0634db95537eeb77d78f402ea70b513b8bc12ed926b379eca53a1ba5038bbc"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "byteorder",
  "clap 2.34.0",
  "crossbeam-channel",
@@ -5124,7 +5144,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "904b55e134b401d8272bf12a1cc46d210833fb594a746c4f8fa173e7b04774c6"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "bv",
  "clap 2.34.0",
  "crossbeam-channel",
@@ -5170,7 +5190,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "283185c58a715406f4f3d7044c306e1e8d70a7c689421d3eb9f48d12000231c8"
 dependencies = [
  "assert_matches",
- "bincode",
+ "bincode 1.3.3",
  "bitflags",
  "byteorder",
  "chrono",
@@ -5275,7 +5295,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "740fb87bea9d7b9eee070244441c9079b44fa223224fb1d6bd23da1b8ec0f2b3"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "clap 3.2.17",
  "crossbeam-channel",
  "log",
@@ -5298,7 +5318,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "079105b92b89a0e0b3f238f1c2c40ebffd2171d632236c20f59abac79a8aa978"
 dependencies = [
  "ahash",
- "bincode",
+ "bincode 1.3.3",
  "bv",
  "caps",
  "curve25519-dalek",
@@ -5344,7 +5364,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0dafff676128fe508ab83147b6fb19534fc33f43ec14789da1f1867e9ea06887"
 dependencies = [
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bitflags",
  "blake3",
  "borsh",
@@ -5393,7 +5413,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "17865dc487a5f38e8f64a8ff3ff14e92a8a71be87ca6ee958ad07f5d1fa4cdf4"
 dependencies = [
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "eager",
  "enum-iterator",
  "itertools",
@@ -5422,7 +5442,7 @@ dependencies = [
  "assert_matches",
  "async-trait",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "chrono-humanize",
  "log",
  "serde",
@@ -5475,7 +5495,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "8f6358358d812f3c1addfc03ffffdb5a1337311515ab16416f66fe17bb6bb34f"
 dependencies = [
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bs58",
  "crossbeam-channel",
  "dashmap",
@@ -5528,7 +5548,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "eaf2c3d608788801b362273df4760dbd7c9c3c8a45521e3934d06ed844a8d7fe"
 dependencies = [
  "arrayref",
- "bincode",
+ "bincode 1.3.3",
  "blake3",
  "bv",
  "bytemuck",
@@ -5590,7 +5610,7 @@ checksum = "9c702cc57432bc16eab54ad7b5668c2a3cdc72b0f820175972b4857e26ac4f49"
 dependencies = [
  "assert_matches",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bitflags",
  "borsh",
  "bs58",
@@ -5667,7 +5687,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "88d0763f9da1b7f6ef635840cf1a2ab9621e3ca84eb81d784333eed56fee3309"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "log",
  "num-derive",
  "num-traits",
@@ -5691,7 +5711,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "4aca4003b97c07c719166f3563a6aa8b502cc12c5ad453fa1161e46d6e70cd65"
 dependencies = [
  "backoff",
- "bincode",
+ "bincode 1.3.3",
  "bytes",
  "bzip2",
  "enum-iterator",
@@ -5724,7 +5744,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ff5fccbcb0c35a9617ad4c7a4feecdd41ceea65d6f35b6949c01b1db400001fc"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "bs58",
  "prost 0.11.0",
  "protobuf-src",
@@ -5815,7 +5835,7 @@ checksum = "ff48b27221d728dd907400711aa42d07d5fe78c6bf9e35f850c78e89ee800e97"
 dependencies = [
  "Inflector",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "borsh",
  "bs58",
  "lazy_static",
@@ -5858,7 +5878,7 @@ version = "1.14.12"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "694e6ecff6764540b555224308fa3cbccb59135e6029761febdba49d8197faaf"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "log",
  "num-derive",
  "num-traits",
@@ -5897,7 +5917,7 @@ dependencies = [
  "aes-gcm-siv",
  "arrayref",
  "base64 0.13.0",
- "bincode",
+ "bincode 1.3.3",
  "bytemuck",
  "byteorder",
  "cipher 0.4.3",
@@ -6116,7 +6136,7 @@ dependencies = [
  "arrayref",
  "assert_matches",
  "base64 0.21.0",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "num-derive",
  "num-traits",
@@ -6149,7 +6169,7 @@ version = "0.1.3"
 dependencies = [
  "arrayref",
  "assert_matches",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "num-derive",
  "num-traits",
@@ -6172,7 +6192,7 @@ version = "0.2.7"
 dependencies = [
  "arrayref",
  "assert_matches",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "num-derive",
  "num-traits",
@@ -6196,7 +6216,7 @@ name = "spl-governance-test-sdk"
 version = "0.1.3"
 dependencies = [
  "arrayref",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "lazy_static",
  "num-derive",
@@ -6215,7 +6235,7 @@ name = "spl-governance-tools"
 version = "0.1.3"
 dependencies = [
  "arrayref",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "num-derive",
  "num-traits",
@@ -6353,7 +6373,7 @@ name = "spl-stake-pool"
 version = "0.7.0"
 dependencies = [
  "arrayref",
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "mpl-token-metadata",
  "num-derive",
@@ -6377,7 +6397,7 @@ dependencies = [
 name = "spl-stake-pool-cli"
 version = "0.7.0"
 dependencies = [
- "bincode",
+ "bincode 2.0.1",
  "borsh",
  "bs58",
  "clap 2.34.0",
@@ -7150,7 +7170,7 @@ version = "0.8.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "911a61637386b789af998ee23f50aa30d5fd7edcec8d6d3dedae5e5815205466"
 dependencies = [
- "bincode",
+ "bincode 1.3.3",
  "bytes",
  "educe",
  "futures-core",
@@ -7588,6 +7608,12 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a156c684c91ea7d62626509bce3cb4e1d9ed5c4d978f7b4352658f96a4c26b4a"
 
 [[package]]
+name = "unty"
+version = "0.0.4"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "6d49784317cd0d1ee7ec5c716dd598ec5b4483ea832a2dced265471cc0f690ae"
+
+[[package]]
 name = "uriparse"
 version = "0.6.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -7653,6 +7679,12 @@ name = "version_check"
 version = "0.9.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5fecdca9a5291cc2b8dcf7dc02453fee791a280f3743cb0905f8822ae463b3fe"
+
+[[package]]
+name = "virtue"
+version = "0.0.18"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "051eb1abcf10076295e815102942cc58f9d5e3b4560e46e53c21e8ff6f3af7b1"
 
 [[package]]
 name = "void"
